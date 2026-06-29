@@ -1,0 +1,79 @@
+.container {
+  background-image: linear-gradient(to top, #9796f0, #fbc7d4);
+  padding: 10%;
+  font-family: Roboto;
+}
+.inner {
+  background-color: #ffffff;
+  padding: 5%;
+}
+.form-inner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #b5b7c4;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 20px;
+  color: #b5b7c4;
+  font-size: 10px;
+}
+.head {
+  font-weight: blod;
+  color: #171f46;
+  margin-bottom: 20px;
+}
+.label {
+  margin-top: 5px;
+}
+.add-button {
+  padding: 5px;
+  background-color: #8b5cf6;
+  color: #ffffff;
+  border-style: none;
+  border-radius: 5px;
+  margin-top: 15px;
+  margin-bottom: -10px;
+  cursor: pointer;
+}
+.appointments-img {
+  height: 100%;
+  width: 30%;
+}
+.line {
+  color: #0e1e89;
+}
+.buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.star-button {
+  padding: 5px;
+  border-radius: 40px;
+  border-color: #9897f0;
+  color: #9897f0;
+  background-color: transparent;
+  font-size: 10px;
+  height: 25px;
+  width: 100px;
+  cursor: pointer;
+}
+.list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.second-head {
+  font-size: 20px;
+}

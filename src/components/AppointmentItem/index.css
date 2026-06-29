@@ -1,0 +1,32 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: space-between;
+  height: 100%;
+  width: 30%;
+  color: #b5b7c4;
+  font-size: 10px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #b5b7c4;
+  padding: 10px;
+}
+.item-title {
+  color: #171f46;
+  font-size: 20px;
+}
+.upper-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.button {
+  padding: 0px;
+  background-color: transparent;
+  cursor: pointer;
+  border-style: none;
+}
+.date {
+  margin-top: -5px;
+}
